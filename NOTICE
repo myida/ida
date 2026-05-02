@@ -1,0 +1,55 @@
+IDA — Infinia Decentralized Identity
+====================================
+
+Copyright 2026 Infinia Technologies and IDA contributors
+
+This product includes software developed by Infinia Technologies and the
+IDA open-source community. Portions are licensed under the Apache License,
+Version 2.0 (`LICENSE`); documentation under CC0 1.0 Universal
+(`LICENSE-docs`).
+
+Project home:   https://github.com/myida/ida
+Documentation:  https://github.com/myida/ida-docs
+Project lead:   Infinia Technologies <opensource@infinia.ai>
+
+Standards conformance:
+
+  - W3C Decentralized Identifiers (DIDs) v1.0          https://www.w3.org/TR/did-core/
+  - W3C Verifiable Credentials Data Model v2.0         https://www.w3.org/TR/vc-data-model-2.0/
+  - DIF DIDComm Messaging v2                           https://identity.foundation/didcomm-messaging/spec/
+  - DIF Presentation Exchange v2.0.0                   https://identity.foundation/presentation-exchange/spec/v2.0.0/
+  - Model Context Protocol (MCP) Identity profile      https://modelcontextprotocol.io/
+  - Agent2Agent (A2A) Protocol                         https://github.com/modelcontextprotocol/
+
+Major third-party dependencies:
+
+  Go API
+  ------
+  github.com/go-chi/chi/v5                BSD-3-Clause
+  github.com/jackc/pgx/v5                 MIT
+  github.com/redis/go-redis/v9            BSD-2-Clause
+  github.com/golang-jwt/jwt/v5            MIT
+  github.com/ethereum/go-ethereum         GNU LGPL-3.0 (used as a library)
+  go.uber.org/zap                         MIT
+
+  TypeScript SDK / Portal / Wallet
+  --------------------------------
+  React 18                                MIT
+  React Native / Expo SDK 50              MIT
+  Vite 5                                  MIT
+  Tailwind CSS                            MIT
+  @noble/curves                           MIT
+  @noble/hashes                           MIT
+  @noble/ciphers                          MIT
+  ethers v6                               MIT
+
+  Smart Contracts (Solidity 0.8.24)
+  ---------------------------------
+  OpenZeppelin Contracts v5               MIT
+  Hardhat                                 MIT
+
+This software is offered under the Apache License, Version 2.0. You may
+not use this software except in compliance with the License. The full
+text is in the `LICENSE` file at the root of this distribution.
+
+This NOTICE file is provided pursuant to Section 4(d) of the License.

@@ -1,0 +1,25 @@
+name: 💬 Feedback or question
+description: For anything that isn't a contributor-interest registration or a security issue.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For open-ended discussion (design, ideas, RFCs), please use [Discussions](../../discussions) instead — they're easier to thread.
+
+        For **security findings**, do NOT open an issue here. See [SECURITY.md](../blob/main/SECURITY.md).
+
+  - type: textarea
+    id: body
+    attributes:
+      label: What's on your mind?
+      description: Question, feedback, idea, or pointer to something you think we got wrong.
+    validations:
+      required: true
+
+  - type: input
+    id: refs
+    attributes:
+      label: Related links
+      description: Discussion, ROADMAP item, spec section, or external reference (optional).

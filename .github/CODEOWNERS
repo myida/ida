@@ -1,0 +1,20 @@
+# Front-door repo CODEOWNERS.
+# Code lives in myida/ida-core; only governance, license, and community-health
+# files live here today. Maintainer review is required on all of them.
+
+# Default — every file requires a maintainer review until per-area owners exist.
+*                       @subhransusekhar
+
+# Governance + license — must not change without explicit maintainer approval.
+/LICENSE                @subhransusekhar
+/LICENSE-docs           @subhransusekhar
+/NOTICE                 @subhransusekhar
+/GOVERNANCE.md          @subhransusekhar
+/CODE_OF_CONDUCT.md     @subhransusekhar
+/SECURITY.md            @subhransusekhar
+/CONTRIBUTING.md        @subhransusekhar
+/MAINTAINERS.md         @subhransusekhar
+/ROADMAP.md             @subhransusekhar
+
+# Repo plumbing
+/.github/**             @subhransusekhar

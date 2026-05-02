@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 GitHub Discussions
+    url: https://github.com/myida/ida/discussions
+    about: Design, ideas, questions, RFC drafts — start here for anything open-ended.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/myida/ida/blob/main/SECURITY.md
+    about: Do NOT use a public issue. Follow SECURITY.md to report privately.
+  - name: 📜 Code of Conduct
+    url: https://github.com/myida/ida/blob/main/CODE_OF_CONDUCT.md
+    about: Report Code of Conduct concerns to conduct@infinia.ai.
+  - name: 🏛 Governance
+    url: https://github.com/myida/ida/blob/main/GOVERNANCE.md
+    about: How decisions get made, RFC process, steering committee.

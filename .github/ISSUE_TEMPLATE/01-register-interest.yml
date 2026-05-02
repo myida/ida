@@ -1,0 +1,81 @@
+name: ✋ Register interest as a contributor
+description: Tell us you want in. We'll reach out when Phase 2 invites go out.
+title: "[Interest] <your name or handle>"
+labels: ["interest", "phase-1"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for wanting to contribute to **IDA**. We are running a phased open-source rollout — code lives in `myida/ida-core` (private) and will be published here in Phase 3. See [`ROADMAP.md`](../blob/main/ROADMAP.md).
+
+        Filling this out tells us you'd like an invite when Phase 2 (private contributor preview) opens. **No commitment to a specific contribution required.**
+
+  - type: input
+    id: focus
+    attributes:
+      label: What you want to work on
+      description: One sentence is fine. e.g. "Solidity audits", "Wallet UX", "DIF PEx conformance", "i18n / translations".
+      placeholder: e.g. Smart contracts and audit tooling
+    validations:
+      required: true
+
+  - type: dropdown
+    id: areas
+    attributes:
+      label: Areas you'd be comfortable in
+      description: Pick all that apply. We use this to decide which channel to invite you to first.
+      multiple: true
+      options:
+        - API (Go / Chi / pgx / Redis)
+        - Portal (TypeScript / React / Vite / Tailwind)
+        - Wallet (React Native / Expo)
+        - SDK (TypeScript)
+        - Smart contracts (Solidity 0.8.24 / Hardhat / OpenZeppelin v5)
+        - ZK / cryptography
+        - Standards work (W3C DID, VC, DIF PEx, DIDComm, MCP-I, A2A)
+        - Docs / technical writing
+        - Translations / i18n
+        - Security / audits
+        - Governance / community
+        - Designer / UX
+        - Other (please describe in the focus field above)
+
+  - type: dropdown
+    id: experience
+    attributes:
+      label: Familiarity with decentralized identity
+      options:
+        - "Building DI/DID systems already"
+        - "Read the W3C specs, implemented some of it"
+        - "Know the concepts, never shipped anything"
+        - "New to it — keen to learn"
+    validations:
+      required: true
+
+  - type: input
+    id: github
+    attributes:
+      label: GitHub handle (if different from the one filing this issue)
+      placeholder: "@your-github-handle"
+
+  - type: input
+    id: contact
+    attributes:
+      label: Optional — a contact email or chat handle if you'd like a direct reply
+      placeholder: you@example.com or @you on a chat platform
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Time zone, availability, prior open-source experience, links to relevant work, ideas you want to discuss.
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirm
+      options:
+        - label: I've read the [Code of Conduct](../blob/main/CODE_OF_CONDUCT.md) and agree to abide by it.
+          required: true
+        - label: I understand the project will require [DCO sign-off](https://developercertificate.org/) on commits, and the source code is dual-licensed under Apache 2.0 (code) and CC0 1.0 (docs).
+          required: true
